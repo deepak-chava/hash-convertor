@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HashVault - Cryptographic Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛡 HashVault</h1>
+  <p>Cryptographic Hash Generator & Verification System</p>
+</header>
+
+<main>
+<section class="panel">
+<h2>Text to Hash Converter</h2>
+
+<textarea id="inputText" placeholder="Enter your text here..."></textarea>
+
+<select id="algorithm">
+<option value="SHA-256">SHA-256</option>
+<option value="SHA-512">SHA-512</option>
+</select>
+
+<button onclick="generateHash()">Generate Hash</button>
+
+<h3>Generated Hash</h3>
+<textarea id="hashOutput" readonly placeholder="Your hash will appear here"></textarea>
+
+<button onclick="copyHash()">Copy Hash</button>
+</section>
+
+<section class="panel">
+<h2>Hash Verification</h2>
+
+<textarea id="verifyText" placeholder="Enter original text"></textarea>
+
+<textarea id="expectedHash" placeholder="Paste expected hash"></textarea>
+
+<select id="verifyAlgorithm">
+<option value="SHA-256">SHA-256</option>
+<option value="SHA-512">SHA-512</option>
+</select>
+
+<button onclick="verifyHash()">Verify Hash</button>
+
+<h3 id="verifyResult">Verification result will appear here.</h3>
+</section>
+</main>
+
+<footer>
+<p>HashVault | Cybersecurity Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
